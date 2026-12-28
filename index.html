@@ -104,11 +104,10 @@
             </article>
             <article class="producto">
                 <h3>Tueste Intenso</h3>
-                <p class="notas">..</p>
                 <p>..</p>
                 <dl>
                     <dt>Tueste</dt>
-                    <dd>Oscuro</dd>
+                    <dd>Medio-Oscuro</dd>
                 </dl>
             </article>
         </div>
@@ -177,22 +176,27 @@
                 <p>Elige tu café y cuéntanos cuánto necesitas.</p>
             </div>
             <form id="form">
-                <label for="nombre">Nombre<input id="nombre" required /></label>
-                <label for="correo"
-                    >Correo<input id="correo" type="email" required
-                /></label>
-                <label for="cafe"
-                    >Café<select id="cafe">
+                <label for="nombre">
+                    Nombre <input id="nombre" required />
+                </label>
+                <label for="telefono">
+                    Telefono <input id="telefono" type="tel" required />
+                </label>
+                <label for="cafe">
+                    Café
+                    <select id="cafe">
                         <option>Aromaz Suave</option>
                         <option>Aromaz Clásico</option>
                         <option>Aromaz Intenso</option>
-                    </select></label
-                >
-                <label for="msg"
-                    >Cantidad y comentarios<textarea
-                        id="msg"
-                        rows="3"
-                    ></textarea>
+                    </select>
+                </label>
+                <label for="cantidad">
+                    Cantidad de Café
+                    <input id="cantidad" type="number" required />
+                </label>
+                <label for="msg">
+                    Cantidad y comentarios
+                    <textarea id="msg" rows="3"></textarea>
                 </label>
                 <button class="boton" type="submit">Enviar pedido</button>
                 <p id="aviso" role="status"></p>

@@ -183,7 +183,7 @@ h2 {
 .producto h3 {
     font-size: 1.45rem;
 }
-.producto .notas {
+.notas {
     color: var(--hoja);
     font-weight: 700;
 }
